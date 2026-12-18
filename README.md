@@ -32,50 +32,50 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Banco de Moçambique — 40 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Banco de Moçambique — 40 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | MZN | buy | 17.23 |
 | AED | MZN | sell | 17.57 |
-| AUD | MZN | buy | 40.61 |
-| AUD | MZN | sell | 41.43 |
-| BRL | MZN | buy | 10.99 |
-| BRL | MZN | sell | 11.21 |
+| AUD | MZN | buy | 40.94 |
+| AUD | MZN | sell | 41.76 |
+| BRL | MZN | buy | 11.16 |
+| BRL | MZN | sell | 11.39 |
 | BWP | MZN | buy | 4.63 |
 | BWP | MZN | sell | 4.72 |
-| CAD | MZN | buy | 43.78 |
-| CAD | MZN | sell | 44.66 |
-| CHF | MZN | buy | 72.81 |
-| CHF | MZN | sell | 74.27 |
-| CNH | MZN | buy | 9.42 |
-| CNH | MZN | sell | 9.61 |
-| CNY | MZN | buy | 9.43 |
-| CNY | MZN | sell | 9.62 |
-| DKK | MZN | buy | 9.06 |
-| DKK | MZN | sell | 9.24 |
-| EUR | MZN | buy | 67.71 |
-| EUR | MZN | sell | 69.07 |
-| GBP | MZN | buy | 80.87 |
-| GBP | MZN | sell | 82.49 |
+| CAD | MZN | buy | 43.83 |
+| CAD | MZN | sell | 44.71 |
+| CHF | MZN | buy | 72.98 |
+| CHF | MZN | sell | 74.45 |
+| CNH | MZN | buy | 9.43 |
+| CNH | MZN | sell | 9.62 |
+| CNY | MZN | buy | 9.44 |
+| CNY | MZN | sell | 9.63 |
+| DKK | MZN | buy | 9.08 |
+| DKK | MZN | sell | 9.26 |
+| EUR | MZN | buy | 67.85 |
+| EUR | MZN | sell | 69.21 |
+| GBP | MZN | buy | 80.92 |
+| GBP | MZN | sell | 82.54 |
 | KWD | MZN | buy | 203.97 |
 | KWD | MZN | sell | 208.06 |
 | MUR | MZN | buy | 1.34 |
 | MUR | MZN | sell | 1.37 |
-| NOK | MZN | buy | 6.29 |
-| NOK | MZN | sell | 6.42 |
-| NZD | MZN | buy | 33.66 |
-| NZD | MZN | sell | 34.34 |
-| SEK | MZN | buy | 5.98 |
-| SEK | MZN | sell | 6.1 |
+| NOK | MZN | buy | 6.33 |
+| NOK | MZN | sell | 6.46 |
+| NZD | MZN | buy | 33.89 |
+| NZD | MZN | sell | 34.57 |
+| SEK | MZN | buy | 6.01 |
+| SEK | MZN | sell | 6.13 |
 | USD | MZN | buy | 63.27 |
 | USD | MZN | sell | 64.54 |
 | XDR | MZN | buy | 84.02 |
-| XDR | MZN | sell | 85.71 |
-| ZAR | MZN | buy | 3.58 |
-| ZAR | MZN | sell | 3.65 |
-| ZMK | MZN | buy | 2.89 |
-| ZMK | MZN | sell | 2.95 |
+| XDR | MZN | sell | 85.7 |
+| ZAR | MZN | buy | 3.57 |
+| ZAR | MZN | sell | 3.64 |
+| ZMK | MZN | buy | 2.88 |
+| ZMK | MZN | sell | 2.94 |
 
 </details>
 
