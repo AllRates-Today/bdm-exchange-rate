@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-25 by Banco de Moçambique — 40 rates. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-28 by Banco de Moçambique — 40 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | MZN | buy | 17.23 |
 | AED | MZN | sell | 17.57 |
-| AUD | MZN | buy | 41.11 |
-| AUD | MZN | sell | 41.94 |
-| BRL | MZN | buy | 11.19 |
-| BRL | MZN | sell | 11.42 |
-| BWP | MZN | buy | 4.62 |
-| BWP | MZN | sell | 4.71 |
-| CAD | MZN | buy | 43.99 |
-| CAD | MZN | sell | 44.88 |
-| CHF | MZN | buy | 73.06 |
-| CHF | MZN | sell | 74.53 |
-| CNH | MZN | buy | 9.43 |
-| CNH | MZN | sell | 9.62 |
-| CNY | MZN | buy | 9.44 |
-| CNY | MZN | sell | 9.63 |
+| AUD | MZN | buy | 41.1 |
+| AUD | MZN | sell | 41.92 |
+| BRL | MZN | buy | 11.2 |
+| BRL | MZN | sell | 11.43 |
+| BWP | MZN | buy | 4.63 |
+| BWP | MZN | sell | 4.72 |
+| CAD | MZN | buy | 44.06 |
+| CAD | MZN | sell | 44.94 |
+| CHF | MZN | buy | 73.18 |
+| CHF | MZN | sell | 74.65 |
+| CNH | MZN | buy | 9.46 |
+| CNH | MZN | sell | 9.65 |
+| CNY | MZN | buy | 9.47 |
+| CNY | MZN | sell | 9.66 |
 | DKK | MZN | buy | 9.04 |
-| DKK | MZN | sell | 9.22 |
-| EUR | MZN | buy | 67.58 |
-| EUR | MZN | sell | 68.94 |
+| DKK | MZN | sell | 9.23 |
+| EUR | MZN | buy | 67.6 |
+| EUR | MZN | sell | 68.96 |
 | GBP | MZN | buy | 80.75 |
 | GBP | MZN | sell | 82.37 |
 | KWD | MZN | buy | 204.03 |
@@ -70,12 +70,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | SEK | MZN | sell | 6.14 |
 | USD | MZN | buy | 63.27 |
 | USD | MZN | sell | 64.54 |
-| XDR | MZN | buy | 84.06 |
+| XDR | MZN | buy | 84.07 |
 | XDR | MZN | sell | 85.75 |
-| ZAR | MZN | buy | 3.56 |
-| ZAR | MZN | sell | 3.63 |
-| ZMK | MZN | buy | 2.8 |
-| ZMK | MZN | sell | 2.85 |
+| ZAR | MZN | buy | 3.54 |
+| ZAR | MZN | sell | 3.61 |
+| ZMK | MZN | buy | 2.78 |
+| ZMK | MZN | sell | 2.84 |
 
 </details>
 
