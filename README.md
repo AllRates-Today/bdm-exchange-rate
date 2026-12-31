@@ -32,40 +32,40 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Banco de Moçambique — 40 rates. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Banco de Moçambique — 40 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | MZN | buy | 17.23 |
 | AED | MZN | sell | 17.57 |
 | AUD | MZN | buy | 40.99 |
-| AUD | MZN | sell | 41.82 |
-| BRL | MZN | buy | 11.15 |
-| BRL | MZN | sell | 11.37 |
+| AUD | MZN | sell | 41.81 |
+| BRL | MZN | buy | 11.18 |
+| BRL | MZN | sell | 11.4 |
 | BWP | MZN | buy | 4.59 |
 | BWP | MZN | sell | 4.69 |
 | CAD | MZN | buy | 43.83 |
 | CAD | MZN | sell | 44.71 |
-| CHF | MZN | buy | 72.91 |
-| CHF | MZN | sell | 74.37 |
+| CHF | MZN | buy | 72.84 |
+| CHF | MZN | sell | 74.3 |
 | CNH | MZN | buy | 9.5 |
 | CNH | MZN | sell | 9.69 |
 | CNY | MZN | buy | 9.5 |
 | CNY | MZN | sell | 9.69 |
 | DKK | MZN | buy | 8.98 |
 | DKK | MZN | sell | 9.16 |
-| EUR | MZN | buy | 67.13 |
-| EUR | MZN | sell | 68.48 |
-| GBP | MZN | buy | 80.4 |
-| GBP | MZN | sell | 82.01 |
+| EUR | MZN | buy | 67.11 |
+| EUR | MZN | sell | 68.46 |
+| GBP | MZN | buy | 80.41 |
+| GBP | MZN | sell | 82.02 |
 | KWD | MZN | buy | 203.9 |
 | KWD | MZN | sell | 207.99 |
 | MUR | MZN | buy | 1.36 |
 | MUR | MZN | sell | 1.39 |
-| NOK | MZN | buy | 6.33 |
+| NOK | MZN | buy | 6.32 |
 | NOK | MZN | sell | 6.45 |
-| NZD | MZN | buy | 33.89 |
-| NZD | MZN | sell | 34.57 |
+| NZD | MZN | buy | 33.87 |
+| NZD | MZN | sell | 34.55 |
 | SEK | MZN | buy | 5.98 |
 | SEK | MZN | sell | 6.1 |
 | USD | MZN | buy | 63.27 |
@@ -74,8 +74,8 @@ The image is rendered live, so it follows the central bank's publications on npm
 | XDR | MZN | sell | 85.72 |
 | ZAR | MZN | buy | 3.53 |
 | ZAR | MZN | sell | 3.6 |
-| ZMK | MZN | buy | 2.79 |
-| ZMK | MZN | sell | 2.85 |
+| ZMK | MZN | buy | 2.81 |
+| ZMK | MZN | sell | 2.87 |
 
 </details>
 
